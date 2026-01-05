@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet"
+          href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css"
+          crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <title>Height Converter</title>
+</head>
+<body>
+    <div class="wrapper">
+        <h1>Height Converter</h1>
+        <div class="input-section">
+            <form id="mainForm">
+                <input id="heightInput" type="number" placeholder="Enter Height...">
+            </form>
+            <select id="firOpt">
+                <option selected>Select</option>
+                <option>Centimeters</option>
+                <option>Meters</option>
+                <option>Kilometers</option>
+                <option>Inches</option>
+                <option>Miles</option>
+                <option>Feet</option>
+            </select>
+            <button id="swapButton" class="swap-btn">⇄</button>
+            <select id="secOpt">
+                <option selected>Select</option>
+                <option>Centimeters</option>
+                <option>Meters</option>
+                <option>Kilometers</option>
+                <option>Inches</option>
+                <option>Miles</option>
+                <option>Feet</option>
+            </select>
+        </div>
+
+        <div id="output" class="output-container" style="visibility:hidden;">
+            <div class="card">
+                <h3 id="heightName" class="label"></h3>
+                <p id="heightOutput" class="value"></p>
+            </div>
+            <div class="card">
+                <h3 id="convertedHeightName" class="label"></h3>
+                <p id="finalOutput" class="value"></p>
+            </div>
+        </div>
+
+        <button id="resetButton" style="visibility:hidden;">Reset</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
